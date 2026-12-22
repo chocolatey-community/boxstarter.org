@@ -24,7 +24,7 @@ jobs:
       - name: Setup ReviewDog
         uses: reviewdog/action-setup@v1.5.0
       - name: Run misspell with reviewdog
-        uses: reviewdog/action-misspell@v1.31.1
+        uses: reviewdog/action-misspell@v1.31.2
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           reporter: ${{ steps.reporter.outputs.value }}
